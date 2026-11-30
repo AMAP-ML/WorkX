@@ -18,19 +18,19 @@
 <h1 align="center">WorkX Desktop</h1>
 
 <p align="center">
-  <a href="docs/readme/workx-desktop.png">
+  <a href="docs/readme/workx-desktop.png?_t=1795770567">
     <picture>
-      <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.zh-CN.mobile.webp">
-      <img src="docs/readme/workx-cover.zh-CN.webp" width="700" alt="WorkX Desktop，本地优先、端云协同的 AI 助手。界面从左到右展示项目、对话和演示稿预览。">
+      <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.zh-CN.mobile.webp?_t=1796028780">
+      <img src="docs/readme/workx-cover.zh-CN.webp?_t=1796028780" width="700" alt="WorkX Desktop，高性价比、隐私优先的AI助手。界面从左到右展示项目、对话和演示稿预览。">
     </picture>
   </a>
 </p>
 
-<p align="center"><strong>让本地与云端模型在同一场对话中协作</strong></p>
+<p align="center"><strong>高性价比、隐私优先的AI助手</strong></p>
 
 <p align="center">中文 | <a href="README.en.md" lang="en" hreflang="en">English</a></p>
 
-WorkX 是一款本地优先、支持端云协同的 AI 助手。下载本地模型后，就能在 Mac 上离线读文档、改草稿。核对多份报表、写分析报告时，混合模式会在同一段对话中按需调用本地或云端模型。
+WorkX 是一款高性价比、隐私优先的AI助手。下载本地模型后，就能在 Mac 上离线读文档、改草稿。核对多份报表、写分析报告时，混合模式会在同一段对话中按需调用本地或云端模型。
 
 在 9 组办公和开发任务中，混合模式比全云模式少用了 **42.61%** 的云端 token，云端费用降低了 **38.05%**。
 

@@ -18,19 +18,19 @@
 <h1 align="center">WorkX Desktop</h1>
 
 <p align="center">
-  <a href="docs/readme/workx-desktop.png">
+  <a href="docs/readme/workx-desktop.png?_t=1795770567">
     <picture>
-      <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.en.mobile.webp">
-      <img src="docs/readme/workx-cover.en.webp" width="700" alt="WorkX Desktop, a local-first AI assistant that uses on-device and cloud models. The interface shows a project, a conversation and a slide preview.">
+      <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.en.mobile.webp?_t=1796028780">
+      <img src="docs/readme/workx-cover.en.webp?_t=1796028780" width="700" alt="WorkX Desktop, a cost-effective, privacy-first AI assistant. The interface shows a project, a conversation and a slide preview.">
     </picture>
   </a>
 </p>
 
-<p align="center"><strong>Local and cloud models working together in one conversation</strong></p>
+<p align="center"><strong>A cost-effective, privacy-first AI assistant</strong></p>
 
 <p align="center"><a href="README.md" lang="zh-CN" hreflang="zh-CN">中文</a> | English</p>
 
-WorkX is a local-first AI assistant that lets on-device and cloud models work together. Download a local model to read documents and edit drafts offline on your Mac. When you cross-check figures across reports or write up your analysis, hybrid mode uses local or cloud models as needed within the same conversation.
+WorkX is a cost-effective, privacy-first AI assistant. Download a local model to read documents and edit drafts offline on your Mac. When you cross-check figures across reports or write up your analysis, hybrid mode uses local or cloud models as needed within the same conversation.
 
 Across nine office and development scenarios, hybrid mode used **42.61%** fewer cloud tokens than cloud-only mode and reduced cloud costs by **38.05%**.
 
