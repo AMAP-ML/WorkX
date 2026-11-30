@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WorkX 是一款本地优先、支持端云协同的 AI 助手。了解端云协同的评测结果、下载 macOS 版并查看最新进展。">
+  <link rel="icon" href="workx-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>WorkX Desktop · 本地优先、端云协同的 AI 助手</title>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="WorkX Desktop 首页">
+        <img src="workx-icon.png" width="32" height="32" alt="">
+        <b>WorkX</b> <span>Desktop</span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#quick-start">快速开始</a>
+        <a href="#changelog">更新日志</a>
+        <a href="#metrics">评测数据</a>
+        <a class="repo-link" href="https://github.com/AMAP-ML/WorkX" lang="en">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="product-title">
+      <div class="hero-copy">
+        <h1 id="product-title">本地优先、<br><em>端云协同</em>的 AI 助手</h1>
+        <p>用本地模型离线读文档、改草稿。需要比对多份报表时，云端模型可以在同一段对话里接手分析。</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/AMAP-ML/WorkX/releases/download/0.1.0/WorkX-0.1.0-mac-arm64.dmg">下载 macOS 版</a>
+          <a class="button secondary" href="https://github.com/AMAP-ML/WorkX#readme">阅读文档</a>
+        </div>
+        <p class="platform">WorkX 0.1.0 <span>·</span> Apple Silicon <span>·</span> macOS 26 及以上</p>
+      </div>
+      <a class="preview" href="readme/workx-desktop.png" aria-label="查看 WorkX 桌面界面大图">
+        <img src="readme/workx-desktop.png" width="1567" height="1036" fetchpriority="high" alt="WorkX 正在分析季度经营数据，对话旁可直接预览带有收入和毛利图表的演示稿。">
+      </a>
+    </section>
+
+    <div class="guide">
+      <section id="quick-start">
+        <h2>快速开始</h2>
+        <ol>
+          <li><a href="https://github.com/AMAP-ML/WorkX/releases/download/0.1.0/WorkX-0.1.0-mac-arm64.dmg">下载 WorkX 0.1.0</a>，打开安装包，将 WorkX 拖入「应用程序」。</li>
+          <li>从 <a href="https://github.com/AMAP-ML/WorkX/releases/tag/0.1.0">0.1.0 发布页</a>复制激活码，首次打开 WorkX 时按提示粘贴。</li>
+          <li>打开「设置 → 模型」，选择<a href="https://github.com/AMAP-ML/WorkX#支持的模型与接口">本地或云端模型</a>。</li>
+        </ol>
+      </section>
+      <section id="changelog">
+        <h2>更新日志</h2>
+        <ul class="updates">
+          <!-- 新条目添加在顶部。 -->
+          <li><time datetime="2026-11-30">2026-11-30</time><p>Windows 版 WorkX 正在开发中。</p></li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="metrics" aria-labelledby="cloud-title" class="cloud">
+      <div class="cloud-intro">
+        <h2 id="cloud-title">端云协同的用量与费用</h2>
+        <p>在 9 组办公和开发任务中，以 MiniCPM-V-4.7-35B-A3B 作为本地模型，对比混合模式与全云模式。</p>
+      </div>
+      <div class="measure">
+        <h3>云端 token 用量减少</h3>
+        <p class="value">42.61<span>%</span></p>
+        <div class="meter" aria-hidden="true"><i style="width:42.61%"></i></div>
+        <p class="baseline"><span>全云 100%</span> → <span>混合 57.39%</span></p>
+      </div>
+      <div class="measure">
+        <h3>估算云端费用降低</h3>
+        <p class="value">38.05<span>%</span></p>
+        <div class="meter" aria-hidden="true"><i style="width:38.05%"></i></div>
+        <p class="baseline"><span>全云 $19.54</span> → <span>混合 $12.11</span></p>
+      </div>
+    </section>
+
+    <div class="benchmarks">
+      <section class="panel" aria-labelledby="inference-title">
+        <h2 id="inference-title">端侧推理</h2>
+        <p class="panel-intro">在 Apple M5 Pro 的短上下文测试中，两个本地模型的生成速度均有提升。</p>
+        <table>
+          <caption>生成速度（token/s）</caption>
+          <thead><tr><th scope="col">模型</th><th scope="col">优化前</th><th scope="col">优化后</th><th scope="col">提速</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">LFM3-1.7B</th><td>75.04</td><td>212.25</td><td><strong>2.83×</strong></td></tr>
+            <tr><th scope="row">MiniCPM-V 4.7</th><td>34.11</td><td>113.08</td><td><strong>3.32×</strong></td></tr>
+          </tbody>
+        </table>
+        <details>
+          <summary>加载内存与首 token 等待时间</summary>
+          <table>
+            <caption>模型加载内存（GiB）</caption>
+            <thead><tr><th scope="col">模型</th><th scope="col">优化前</th><th scope="col">优化后</th><th scope="col">降幅</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">LFM3-1.7B</th><td>3.22</td><td>0.91</td><td>71.9%</td></tr>
+              <tr><th scope="row">MiniCPM-V 4.7</th><td>65</td><td>15.65</td><td>75.9%</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>多轮会话回放中的首 token 等待时间（秒）</caption>
+            <thead><tr><th scope="col">模型</th><th scope="col">优化前</th><th scope="col">优化后</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">LFM3-1.7B</th><td>4.19</td><td>0.79</td></tr>
+              <tr><th scope="row">MiniCPM-V 4.7</th><td>12.14</td><td>2.35</td></tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="office-title">
+        <h2 id="office-title">办公与开发评测</h2>
+        <p class="panel-intro">本次文件排版评测中，WorkX 的 Excel 美观度排名第一，PowerPoint 平均名次与 WorkBuddy 相差 0.02。</p>
+        <table>
+          <caption>文件美观度平均名次（越低越好）</caption>
+          <thead><tr><th scope="col">文件</th><th scope="col">WorkX</th><th scope="col">Codex</th><th scope="col">WorkBuddy</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Excel</th><td><strong>1.63</strong></td><td>3.29</td><td>1.94</td></tr>
+            <tr><th scope="row">PowerPoint</th><td>2.41</td><td>2.93</td><td><strong>2.39</strong></td></tr>
+          </tbody>
+        </table>
+        <details>
+          <summary>公开基准得分与平均 token 用量</summary>
+          <table>
+            <caption>Harness-bench 得分（越高越好）</caption>
+            <thead><tr><th scope="col">类别（任务数）</th><th scope="col">WorkX</th><th scope="col">Codex</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">代码（29）</th><td>70.87</td><td>73.95</td></tr>
+              <tr><th scope="row">办公（38）</th><td>75.42</td><td>75.68</td></tr>
+              <tr><th scope="row">通用（39）</th><td>75.73</td><td>76.23</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>WorkBuddy-Bench 得分（越高越好）</caption>
+            <thead><tr><th scope="col">类别（任务数）</th><th scope="col">WorkX</th><th scope="col">Codex</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">代码（80）</th><td>66.89</td><td>66.12</td></tr>
+              <tr><th scope="row">办公（50）</th><td>72.94</td><td>74.47</td></tr>
+              <tr><th scope="row">Web（70）</th><td>56.04</td><td>53.04</td></tr>
+              <tr><th scope="row">安全（60）</th><td>52.03</td><td>53.91</td></tr>
+            </tbody>
+          </table>
+          <p>本次评测中，WorkX 平均使用 83,470 个 token，较 Codex 的 95,592 个少 12.68%。</p>
+        </details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

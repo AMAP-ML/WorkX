@@ -21,7 +21,7 @@
   <a href="docs/readme/workx-desktop.png">
     <picture>
       <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.zh-CN.mobile.webp">
-      <img src="docs/readme/workx-cover.zh-CN.webp" width="700" alt="WorkX Desktop，适用于 Apple Silicon Mac 的 AI 办公助手。界面从左到右展示项目、对话和演示稿预览。">
+      <img src="docs/readme/workx-cover.zh-CN.webp" width="700" alt="WorkX Desktop，本地优先、端云协同的 AI 助手。界面从左到右展示项目、对话和演示稿预览。">
     </picture>
   </a>
 </p>
@@ -30,7 +30,7 @@
 
 <p align="center">中文 | <a href="README.en.md" lang="en" hreflang="en">English</a></p>
 
-WorkX 是一款本地优先、支持端云协同的 AI 办公助手。下载本地模型后，就能在 Mac 上离线读文档、改草稿。核对多份报表、写分析报告时，混合模式会在同一段对话中按需调用本地或云端模型。
+WorkX 是一款本地优先、支持端云协同的 AI 助手。下载本地模型后，就能在 Mac 上离线读文档、改草稿。核对多份报表、写分析报告时，混合模式会在同一段对话中按需调用本地或云端模型。
 
 在 9 组办公和开发任务中，混合模式比全云模式少用了 **42.61%** 的云端 token，云端费用降低了 **38.05%**。
 
@@ -48,9 +48,15 @@ WorkX 是一款本地优先、支持端云协同的 AI 办公助手。下载本�
 
 <div align="center">
 
-[办公体验](#办公体验) · [端云协同](#端云协同) · [端侧推理](#端侧推理优化) · [社群](#社群)
+[更新日志](#更新日志) · [办公体验](#办公体验) · [端云协同](#端云协同) · [端侧推理](#端侧推理优化)
 
 </div>
+
+## 更新日志
+
+<!-- 新条目添加在顶部。 -->
+
+- **2026-11-30**　Windows 版 WorkX 正在开发中。
 
 ## 办公体验
 
@@ -185,12 +191,6 @@ flowchart LR
 - **降低内存**：20K 上下文测试中，MLX 峰值内存下降 **30.8%**。
 
 - **动态缓存**：启动时按可用内存规划专家缓存，每轮按负载调整缓存大小，复用权重减少 SSD 读取。
-
-## 社群
-
-用 WorkX 时，哪一步帮你省了时间？哪儿用着还不顺手？欢迎加入我们的社群交流讨论！
-
-<!-- 社群二维码位置。 -->
 
 ## 致谢
 

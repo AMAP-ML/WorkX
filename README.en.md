@@ -21,7 +21,7 @@
   <a href="docs/readme/workx-desktop.png">
     <picture>
       <source media="(max-width: 600px)" srcset="docs/readme/workx-cover.en.mobile.webp">
-      <img src="docs/readme/workx-cover.en.webp" width="700" alt="WorkX Desktop, an AI office assistant for Apple Silicon Macs. The interface shows a project, a conversation and a slide preview.">
+      <img src="docs/readme/workx-cover.en.webp" width="700" alt="WorkX Desktop, a local-first AI assistant that uses on-device and cloud models. The interface shows a project, a conversation and a slide preview.">
     </picture>
   </a>
 </p>
@@ -30,7 +30,7 @@
 
 <p align="center"><a href="README.md" lang="zh-CN" hreflang="zh-CN">中文</a> | English</p>
 
-WorkX is a local-first AI office assistant that lets on-device and cloud models work together. Download a local model to read documents and edit drafts offline on your Mac. When you cross-check figures across reports or write up your analysis, hybrid mode uses local or cloud models as needed within the same conversation.
+WorkX is a local-first AI assistant that lets on-device and cloud models work together. Download a local model to read documents and edit drafts offline on your Mac. When you cross-check figures across reports or write up your analysis, hybrid mode uses local or cloud models as needed within the same conversation.
 
 Across nine office and development scenarios, hybrid mode used **42.61%** fewer cloud tokens than cloud-only mode and reduced cloud costs by **38.05%**.
 
@@ -48,9 +48,15 @@ To try WorkX on a Mac with Apple silicon running macOS 26 or later, download the
 
 <div align="center">
 
-[Office experience](#office-experience) · [Local and cloud](#localcloud-coordination) · [On-device inference](#on-device-inference-optimization) · [Community](#community)
+[Changelog](#changelog) · [Office experience](#office-experience) · [Local and cloud](#localcloud-coordination) · [On-device inference](#on-device-inference-optimization)
 
 </div>
+
+## Changelog
+
+<!-- Add the newest entries first. -->
+
+- **2026-11-30** — The Windows version of WorkX is in development.
 
 ## Office experience
 
@@ -185,12 +191,6 @@ WorkX adjusts the inference workload in response to temperature and fan activity
 - **On-demand loading.** On Apple silicon Macs with 18–24 GB of memory, WorkX enables LES by default and loads expert weights as needed.
 - **Lower memory use.** Peak MLX memory use fell by **30.8%** in a test with a 20K-token context.
 - **Adaptive caching.** WorkX sizes the expert cache to fit available memory at startup and adjusts it each turn to match the workload. Reusing weights reduces reads from the SSD.
-
-## Community
-
-Where has WorkX saved you time? What still feels awkward? Join the WorkX community and tell us about your experience.
-
-<!-- Community QR code goes here. -->
 
 ## Acknowledgments
 
